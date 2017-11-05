@@ -1,7 +1,6 @@
 <html>
 	<head>
 		<title>Head First Lounge</title>
-		<!-->第一个页面<-->
 	</head>
 	<body>
 		<h1>Welcome to the Head First Lounge<h1>
