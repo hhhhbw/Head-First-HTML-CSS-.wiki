@@ -28,11 +28,11 @@ HTML也有内在样式，但是可重用性，可维护性性不高。但是from
 unordered list——ul
 ordered list——ol
 list item——li
-### 字符实体
-1.< = &lt
-2.> = &gt
-3.& = &amp
-4.© = &copyright<br>
+### 字符实体<br>
+1.< = &lt<br>
+2.> = &gt<br>
+3.& = &amp<br>
+4.© = &copyright
 ### 嵌套列表
 ## eg:
 <html>
