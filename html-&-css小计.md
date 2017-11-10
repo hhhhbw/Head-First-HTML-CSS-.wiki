@@ -28,7 +28,7 @@ HTML也有内在样式，但是可重用性，可维护性性不高。但是from
 unordered list——ul
 ordered list——ol
 list item——li
-嵌套列表
+### 嵌套列表
 ## eg:
    <ol>
       <li>
@@ -45,8 +45,8 @@ list item——li
         I definitely won't be passing any cars.
       </li>
     </ol>
-### 字符实体
-< = &lt<br>
+
+<br>< = &lt<br>
 > = &gt<br>
 & = &amp<br>
 © = &copyright<br>
