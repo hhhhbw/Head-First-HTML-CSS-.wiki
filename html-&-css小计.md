@@ -30,6 +30,15 @@ ordered list——ol
 list item——li
 ### 嵌套列表
 ## eg:
+<html>
+         <head>
+           <style type="text/css">
+             h1{
+                text-align:center;
+                background-color:#fff;
+               }
+         </head>
+<body>
    <ol>
       <li>
         <ul>
@@ -45,7 +54,9 @@ list item——li
         I definitely won't be passing any cars.
       </li>
     </ol>
-
+</body>
+</html>
+### 字符实体
 <br>< = &lt<br>
 > = &gt<br>
 & = &amp<br>
