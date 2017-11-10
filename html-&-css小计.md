@@ -45,3 +45,8 @@ list item——li
         I definitely won't be passing any cars.
       </li>
     </ol>
+### 字符实体
+< = &lt
+> = &gt
+& = &amp
+© = &copyright
