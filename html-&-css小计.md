@@ -29,7 +29,8 @@ unordered list——ul
 ordered list——ol
 list item——li
 嵌套列表
-eg:<ul>
+## eg:
+   <ul>
       <li>
         <ol>
           <li>Walla Walla, WA</li> 
@@ -39,5 +40,8 @@ eg:<ul>
           <li>Truth or Consequences, NM</li>
           <li>Why, AZ</li> 
         </ol>
+      </li>
+      <li>
+        I definitely won't be passing any cars.
       </li>
     </ul>
