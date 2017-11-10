@@ -35,15 +35,18 @@ list item——li
 4.© = &copyright
 ### 嵌套列表
 ## eg:
-   &lt ol &gt
-      &lt li &gt
-        &lt ul &gt
-          &lt li &gt Walla Walla, WA &lt /li &gt 
-          &lt li &gt Magic City, ID &lt /li &gt
-        &lt /ul &gt
-      &lt /li &gt
-      &lt li &gt
-        I definitely won't be passing any cars.
-      &lt /li &gt
-    &lt /ol &gt
-
+<p>
+  <ul>
+      <li>
+        <ol>
+          <li>Walla Walla, WA</li> 
+          <li>Magic City, ID</li> 
+          <li>Bountiful, UT</li>
+          <li>Last Chance, CO</li>
+          <li>Truth or Consequences, NM</li>
+          <li>Why, AZ</li> 
+        </ol>
+        <li>Why, AZ</li> 
+      </li>
+    </ul>
+</p>
