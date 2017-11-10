@@ -28,3 +28,16 @@ HTML也有内在样式，但是可重用性，可维护性性不高。但是from
 unordered list——ul
 ordered list——ol
 list item——li
+嵌套列表
+eg:<ul>
+      <li>
+        <ol>
+          <li>Walla Walla, WA</li> 
+          <li>Magic City, ID</li> 
+          <li>Bountiful, UT</li>
+          <li>Last Chance, CO</li>
+          <li>Truth or Consequences, NM</li>
+          <li>Why, AZ</li> 
+        </ol>
+      </li>
+    </ul>
