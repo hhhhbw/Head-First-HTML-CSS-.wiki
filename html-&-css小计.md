@@ -30,20 +30,18 @@ ordered list——ol
 list item——li
 嵌套列表
 ## eg:
-<body>
-   <ul>
+   <ol>
       <li>
-        <ol>
+        <ul>
           <li>Walla Walla, WA</li> 
           <li>Magic City, ID</li> 
           <li>Bountiful, UT</li>
           <li>Last Chance, CO</li>
           <li>Truth or Consequences, NM</li>
           <li>Why, AZ</li> 
-        </ol>
+        </ul>
       </li>
       <li>
         I definitely won't be passing any cars.
       </li>
-    </ul>
-</body>
+    </ol>
