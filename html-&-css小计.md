@@ -31,13 +31,6 @@ list item——li
 ### 嵌套列表
 ## eg:
 <html>
-         <head>
-           <style type="text/css">
-             h1{
-                text-align:center;
-                background-color:#fff;
-               }
-         </head>
 <body>
    <ol>
       <li>
@@ -57,7 +50,7 @@ list item——li
 </body>
 </html>
 ### 字符实体
-<br>< = &lt<br>
-> = &gt<br>
-& = &amp<br>
-© = &copyright<br>
+1.< = &lt
+2.> = &gt
+3.& = &amp
+4.© = &copyright<br>
