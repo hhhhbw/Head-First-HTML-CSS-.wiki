@@ -2,7 +2,7 @@
 HTML也有内在样式，但是可重用性，可维护性性不高。但是from表单的样式是独一无二的。
 # CSS 页面的样式（层叠样式表）
 <style type="text/css">   </style>
-### 可以在<style>元素中添加css样式。但要放在<head>中，
+### 可以在<style>元素中添加css样式。但要放在<head></head>中，
 ### eg:<html>
          <head>
            <style type="text/css">
