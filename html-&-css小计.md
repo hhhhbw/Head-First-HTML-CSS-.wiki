@@ -46,7 +46,7 @@ list item——li
       </li>
     </ol>
 ### 字符实体
-< = &lt
-> = &gt
-& = &amp
-© = &copyright
+### < = &lt
+### > = &gt
+### & = &amp
+### © = &copyright
