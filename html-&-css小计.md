@@ -50,3 +50,87 @@ list item——li
       </li>
     </ul>
 </p>
+<div></div>
+
+HTML5结构标记
+  html文档
+  头部  <header></header>
+  主体  <section></section>
+  底部  <footer></footer>
+  导航  <nav></nav>  主导航
+  边栏  <aside></aside>
+  引用  <article></article>
+ 有兼容性问题/语义化与结构化页面
+
+form  定义一个表单
+      如果没有form，无法使用submit提交
+
+input type
+	text 普通文本框
+	password 密码框
+	radio 单选框
+	  name 组名
+	  value 选项值
+	  checked 默认选中项
+	一组单选框组名必须相同
+	并且只能定义其中一项默认选中
+
+	checkbox 多选框
+	  name 选框组名
+	  value  选项值
+	  checked  默认选中
+
+	submit  提交按钮
+	  value  定义按钮上的文字
+	reset  重置按钮
+	button  普通按钮
+        <button>按钮文字</button>
+
+	file  文件域
+
+select  选择菜单
+   option  定义菜单项
+   如果option不定义value，则将option中间的文本字段作为value提交。
+
+   默认为单行的下拉菜单。
+   用size属性可定义行数。
+   用multiple定义可多选
+
+textarea   文本域  多行文本框
+           rows 行数  cols 列数
+   <textarea>初始值</textarea>
+
+label  文本标签  可以用for属性与某个表单元素绑定
+
+form  name  
+      method  提交方式 get/post
+      action  提交路径
+
+其它标签
+  iframe  width 宽 height 高
+          src 文件路径
+          frameborder  0/1 框架边框
+          scrolling  是否显示滚动条
+                     yes/no
+          name 为框架命名。可以在
+        链接中用target指向该目标。
+  写在一对iframe标签中间的内容为替代内容，如果浏览器不支持框架，就会看到这些内容。
+
+  details  摘要与细节
+           summary  定义摘要
+
+  meter  度量衡，可以显示比例。
+         value 当前值
+         min  最小值
+         max  最大值
+
+  time  定义一个时间 
+        datetime 定义具体时间
+
+  mark  高亮显示内容
+
+
+
+
+
+
